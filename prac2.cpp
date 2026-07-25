@@ -183,15 +183,230 @@
 // }
 
 // Unary Operators :
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int a = 10;
+//     int b = --a;
+
+//     cout << "b = " << b << endl;
+//     cout << "a = " << a << endl;
+
+//     return 0;
+// }
+
+
+// conditional statements :
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = -15;
+
+//     if(n >= 0) {
+//         cout << "n is Positive\n";
+//     } else {
+//         cout << "n is Negativ\n";
+//     }
+
+//     return 0;
+// }
+
+// WAP for Age of Person :
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int age;
+//     cout << "Enter ur age = ";
+//     cin >> age;
+
+//     if(age >= 18) {
+//         cout << "You can vote" << endl;
+//     } else {
+//         cout << "You cannot vote";
+//     }
+
+//     return 0;
+// }
+
+// WAP to find even or odd no.
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n;
+//     cout << "Enter a number = ";
+//     cin >> n;
+
+//     if(n%2 == 0) {
+//         cout << "Number is Even";
+//     } else {
+//         cout << "Number is Odd";
+//     }
+
+//     return 0;
+// }
+
+// More than one if-else :
+// WAP to print the grade according to marks 
+// marks > 90 --> A
+// 80 - 90 --> B
+// <80 --> C
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int marks;
+//     cout << "Enter your marks : ";
+//     cin >> marks;
+
+//     if(marks >= 90){
+//         cout << "Grade A";
+//     } else if(marks>=80 && marks<90){
+//         cout << "Grade B";
+//     } else if(marks>=70 && marks<80){
+//         cout << "Grade C";
+//     } else {
+//         cout << "Fail";
+//     }
+
+//     return 0;
+// }
+
+// Find the characters in lower or upper case :
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     char ch;
+//     cout << "Enter a character = ";
+//     cin >> ch;
+
+//     if(ch >= 65 && ch <= 90){
+//         cout << "UpperCase\n";
+//     } else {
+//         cout << "LowerCase\n";
+//     }
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 45;
+
+//     cout << (n>0 ? "positive":"negative") << endl;
+
+//     return 0;
+// }
+
+// Loops :
+// while loop
+// print no.s from 1 to 5
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int i = 1;
+//     while(i <= 5){
+//         cout << i << endl;
+//         i++;
+//     }
+
+//     return 0;
+// }
+
+// For Loop :
+// Printing from 1 to 10:
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 10;
+
+//     for(int i = 1; i <= n; i++){
+//         cout << i << endl;
+//     }
+
+//     return 0;
+// }
+
+// Printing numbers like this 1 3 5 7 9 in gap of 2 :
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 10;
+
+//     for(int i = 1; i <= n; i = i+2){
+//         cout << i << endl;
+//     }
+
+//     return 0;
+// }
+
+// Cal sum of numbers from 1 to n :
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 10;
+//     int sum = 0;
+
+//     for(int i=1; i<=n ; i++){
+//         sum += i;
+//     }
+
+//     cout << "sum = " << sum;
+
+//     return 0;
+// }
+
+// Sum of ODD numbers from 1 to n :
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 10;
+//     int sum = 0;
+
+//     for(int i = 1; i <= n; i++){
+//         if (i%2 != 0){
+//             sum = sum + i;
+//         }
+//     }
+
+//     cout << sum << endl;
+//     return 0;
+// }
+
+// Sum of odd numbers from 1 to n : using while loop 
+
 #include<iostream>
 using namespace std;
 
 int main(){
-    int a = 10;
-    int b = --a;
+    int n = 10;
+    int sum = 0;
 
-    cout << "b = " << b << endl;
-    cout << "a = " << a << endl;
+    int i = 0;
+    while(i < n){
+        i++;
+        if (i%2 != 0)
+        {
+            // cout << i <<" ";
+            sum += i;
+        }
+    }
+    cout << sum;
 
     return 0;
 }
+
