@@ -389,24 +389,137 @@
 
 // Sum of odd numbers from 1 to n : using while loop 
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-int main(){
-    int n = 10;
-    int sum = 0;
+// int main(){
+//     int n = 10;
+//     int sum = 0;
 
-    int i = 0;
-    while(i < n){
-        i++;
-        if (i%2 != 0)
-        {
-            // cout << i <<" ";
-            sum += i;
-        }
-    }
-    cout << sum;
+//     int i = 0;
+//     while(i < n){
+//         i++;
+//         if (i%2 != 0)
+//         {
+//             // cout << i <<" ";
+//             sum += i;
+//         }
+//     }
+//     cout << sum;
 
-    return 0;
-}
+//     return 0;
+// }
 
+// Nested Loops :
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 5;
+//     for(int i = 1 ; i <= n ; i++){
+//         int m = 5;
+//         for(int j = 1 ; j <= m; j++){
+//             cout <<" *";
+//         }
+//         cout << endl;
+//     }
+//     return 0;
+// }
+
+// Q.1 Sum of all numbers from 1 to N which are divisble by 3.
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 10; // 3,6,9 = 18
+//     int sum = 0;
+
+//     for(int i = 1; i <= n; i++){
+//         if(i%3 == 0){
+//             sum = sum + i;
+//         }
+//     }
+//     cout << sum << endl;
+//     return 0;
+// }
+
+
+// Print the factorial of Number :
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int fact = 1;
+//     int n;
+
+//     cout << "Enter a Number : ";
+//     cin >> n;
+
+//     for(int i = 1; i <= n; i++){
+//         fact = fact * i;
+//     }
+//     cout << "factorial = " << fact;
+
+//     return 0;
+// }
+
+// Square Pattern :
+// ex : 1
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 4;
+
+//     for(int i = 1; i <= n; i++){
+//         for(int j = 1; j <= n ; j++){
+//             cout <<" "<<j;
+//         }
+//         cout << endl;
+//     }
+
+//     return 0;
+// }
+
+// ex : 2 print characters in square :
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     char ch = 'A';
+//     int n = 4;
+
+//     for(int i = 1; i <= n; i++){
+//         for(int j = 1; j <= n; j++){
+//             cout << ch << " ";
+//             ch = ch + 1;
+//         }
+//         cout << endl;
+//     }
+
+//     return 0;
+// }
+
+// Print Numbers in Sequence :
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 3;
+//     int num = 1;
+
+//     for(int i = 1; i <= n ; i++){
+//         for(int j = 1; j <= n; j++){
+//             cout << num << " ";
+//             num = num + 1;
+//         }
+//         cout << endl;
+//     }
+
+//     return 0;
+// }
+
+// Triangle Pattern :
